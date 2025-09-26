@@ -1,0 +1,46 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisis Pesan Pasangan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://view-pages-miray.netlify.app/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="page" id="welcome-page">
+    <h1>👋 Haii ini Hzzny.!</h1>
+    <p>Selamat datang di Web Analisis Pesan Pasangan. Mohon berikan dukungan untuk developer agar semangat terus bikin inovasi!</p>
+    <a href="https://saweria.co/rayydev" target="_blank">
+      <img src="https://files.catbox.moe/1da5kg.png" alt="QR Code Dukungan">
+    </a>
+    <p style="margin-top: 10px; font-size: 0.8rem; color: #8b949e;">Klik QR code di atas untuk beri dukungan 👆</p>
+    <button onclick="showPage('main-page')">Lanjutkan ke Aplikasi</button>
+  </div>
+
+  <div class="page active" id="main-page">
+    <h1>🔍 Analisis Pesan Pasangan</h1>
+    <textarea id="pesan" placeholder="Tulis pesan pasanganmu di sini..."></textarea>
+    <button id="kirim">Analisis Sekarang</button>
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>AI sedang menganalisis...</p>
+    </div>
+  </div>
+
+  <div class="page" id="result-page">
+    <button class="back-btn" onclick="showPage('main-page')">⬅ Kembali</button>
+    <div id="darurat-level" class="darurat-box"></div>
+    <h2>📩 Pesan yang Dianalisis:</h2>
+    <div class="pesan" id="pesan-result"></div>
+    <h2>🤖 Hasil Analisis AI:</h2>
+    <div class="hasil" id="hasil-result"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
